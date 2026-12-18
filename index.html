@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YB's African Prints | Home & Catalog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main Navigation">
+      <a href="index.html" class="brand">YB's African Prints</a>
+      <button id="menu-toggle" class="menu-btn" aria-expanded="false" aria-controls="nav-links">☰ Menu</button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="index.html" class="active">Catalog</a></li>
+        <li><a href="products.html">Order &amp; Custom Requests</a></li>
+        <li><button id="theme-toggle" class="theme-btn" type="button">Dark Mode</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Authentic African Prints &amp; Textiles</h1>
+      <p>Vibrant, high-quality Kente, Ankara, and Batik fabrics sourced with care for your everyday wear and special occasions.</p>
+    </section>
+
+    <section aria-labelledby="catalog-heading">
+      <div class="catalog-header">
+        <h2 id="catalog-heading">Our Fabric Collection</h2>
+        <div class="filter-buttons" role="group" aria-label="Filter fabrics by category">
+          <button type="button" class="filter-btn active" data-filter="all">All Fabrics</button>
+          <button type="button" class="filter-btn" data-filter="kente">Kente</button>
+          <button type="button" class="filter-btn" data-filter="ankara">Ankara</button>
+          <button type="button" class="filter-btn" data-filter="batik">Batik</button>
+        </div>
+      </div>
+
+      <div class="fabric-grid">
+        <article class="fabric-card" data-category="kente">
+          <img src="kente.jpeg" alt="Handwoven gold, green, and red geometric Royal Kente cloth">
+          <div class="card-body">
+            <span class="tag">Kente</span>
+            <h3>Royal Gold Kente</h3>
+            <p>Traditional handwoven strip cloth ideal for weddings, graduations, and formal ceremonies.</p>
+            <p class="price">GHS 350 / half piece</p>
+          </div>
+        </article>
+
+        <article class="fabric-card" data-category="ankara">
+          <img src="ankara.jpeg" alt="Vibrant blue and orange circular swirl pattern Ankara wax print">
+          <div class="card-body">
+            <span class="tag">Ankara</span>
+            <h3>Sunset Swirl Wax Print</h3>
+            <p>100% cotton Hollandaise wax print with bold colors that hold up wash after wash.</p>
+            <p class="price">GHS 180 / 6 yards</p>
+          </div>
+        </article>
+
+        <article class="fabric-card" data-category="batik">
+          <img src="batik.jpeg" alt="Deep emerald green and white hand-dyed floral Batik fabric">
+          <div class="card-body">
+            <span class="tag">Batik</span>
+            <h3>Emerald Hand-Dyed Batik</h3>
+            <p>Soft, breathable handmade wax-resist cotton perfect for casual shirts and dresses.</p>
+            <p class="price">GHS 120 / 4 yards</p>
+          </div>
+        </article>
+
+        <article class="fabric-card" data-category="ankara">
+          <img src="adinkra.jpeg" alt="Crimson and black fabric featuring traditional Adinkra symbols">
+          <div class="card-body">
+            <span class="tag">Ankara</span>
+            <h3>Heritage Adinkra Print</h3>
+            <p>Classic crimson and black cotton print featuring traditional Gye Nyame motifs.</p>
+            <p class="price">GHS 165 / 6 yards</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 YB's African Prints. Open Mon–Sat, 8:00 AM – 6:00 PM.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+</html>
+
+
+
+

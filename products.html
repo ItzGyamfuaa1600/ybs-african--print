@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YB's African Prints | Order &amp; Inquiries</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main Navigation">
+      <a href="index.html" class="brand">YB's African Prints</a>
+      <button id="menu-toggle" class="menu-btn" aria-expanded="false" aria-controls="nav-links">☰ Menu</button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="index.html">Catalog</a></li>
+        <li><a href="products.html" class="active">Order &amp; Custom Requests</a></li>
+        <li><button id="theme-toggle" class="theme-btn" type="button">Dark Mode</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="order-section">
+      <h1>Reserve Fabric or Request Bulk Orders</h1>
+      <p>Fill out the form below to reserve yardage for pickup or ask about matching fabrics for events.</p>
+
+      <form id="order-form" class="order-form" novalidate>
+        <div class="form-group">
+          <label for="customer-name">Full Name *</label>
+          <input type="text" id="customer-name" name="customerName" placeholder="e.g., Ama Mensah" required>
+        </div>
+
+        <div class="form-group">
+          <label for="customer-phone">Phone / WhatsApp Number *</label>
+          <input type="tel" id="customer-phone" name="customerPhone" placeholder="e.g., 024 123 4567" required>
+        </div>
+
+        <div class="form-group">
+          <label for="fabric-choice">Select Fabric Type *</label>
+          <select id="fabric-choice" name="fabricChoice" required>
+            <option value="">-- Choose a fabric --</option>
+            <option value="Royal Gold Kente">Royal Gold Kente</option>
+            <option value="Sunset Swirl Wax Print">Sunset Swirl Wax Print</option>
+            <option value="Emerald Hand-Dyed Batik">Emerald Hand-Dyed Batik</option>
+            <option value="Heritage Adinkra Print">Heritage Adinkra Print</option>
+            <option value="Custom Bulk Order">Custom / Bulk Event Order</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="yards">Quantity (Yards or Pieces) *</label>
+          <input type="number" id="yards" name="yards" min="1" max="100" value="6" required>
+        </div>
+
+        <div class="form-group">
+          <label for="notes">Additional Notes (Colors, Pickup Date)</label>
+          <textarea id="notes" name="notes" rows="4" placeholder="Let us know if you need matching headwraps or a specific pickup time..."></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">Send Order Request</button>
+        <p id="form-feedback" class="feedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 YB's African Prints. Open Mon–Sat, 8:00 AM – 6:00 PM.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
